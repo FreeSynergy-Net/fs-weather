@@ -1,0 +1,15 @@
+# Blueprint of fs-weather (schema 2). Data-only program: forms, manifest, texts, icon names and sample data; the module is fs-module-weather.
+schema = 2
+
+[program]
+name = "weather"
+version = "0.0.1"
+starter_min = "0.0.26"
+skeleton = "0.1.0"
+capability = "weather"
+summary = { en = "Weather for your places" }
+description = { en = "Forecasts for places with the source of each forecast shown." }
+categories = ["Utility"]
+
+[ci]
+release = "75d96558f59120bd64f752a2d91952bf788032cd"
